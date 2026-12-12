@@ -18,7 +18,7 @@ Keep your schedule on your Mac desktop. Choose which calendars to display, use a
 
 1. 打开本页面的 **Releases**，在版本附件 **Assets** 里下载 **Calendar-Nook.dmg**。请跳过 GitHub 自动生成的 Source code 压缩包。无需编程或安装 Xcode。
 2. 双击 DMG，把左边的日历小筑拖到右边的「应用程序」。复制完成后推出磁盘映像。
-3. 在「应用程序」中打开日历小筑。选择「显示月历」即可在桌面使用。要同时显示日程，点「连接并显示」并按需授权。也可以先试用示例。
+3. 在「应用程序」中打开日历小筑。选择「显示月历」即可在桌面使用。要同时显示日程，点「连接并显示」并按需授权。
 
 **首次打开提醒**　本测试版只做了本地临时签名，未通过 Apple Developer ID 签名和公证。macOS 可能阻止首次打开。确认下载来源、文件完整性和提示内容后，按 [Apple 关于安全打开应用的说明](https://support.apple.com/zh-cn/102445) 操作。若提示应用已损坏或含恶意软件，请停止使用。无需关闭系统安全功能。
 
@@ -26,7 +26,7 @@ Keep your schedule on your Mac desktop. Choose which calendars to display, use a
 
 1. Open **Releases**, then download **Calendar-Nook.dmg** under **Assets**. Skip the automatically generated source archives. No Xcode or terminal required.
 2. Open the DMG, drag Calendar Nook onto Applications, then eject the disk image.
-3. Launch Calendar Nook from Applications. Select **Show month** for a calendar without permissions, **Connect and show** for your schedule, or **Try sample data first**.
+3. Launch Calendar Nook from Applications. Select **Show month** for a calendar without permissions, **Connect and show** for your schedule.
 
 **First launch**　This beta has a local ad hoc signature. It has no Apple Developer ID signature or notarization. macOS may block it. Check the source, file integrity and warning, then follow [Apple’s guidance](https://support.apple.com/en-us/102445). Stop if macOS reports damage or malware. Keep system security features enabled.
 
@@ -49,23 +49,6 @@ Choose **Events → Layout → Month only** to see the current month with today 
 5. 关闭编辑器后，桌面卡片会继续显示。从菜单栏的日历图标可以重新打开编辑器或退出应用。  
    Closing the editor keeps your desktop cards visible. Use the calendar icon in the menu bar to reopen the editor or quit the app.
 
-## 纯色主题 · Solid themes
-
-在「外观」里点选色卡，再点「底色」「文字」或「高亮」微调。右侧回转箭头恢复当前主题的默认配色。每张卡片分别记住每套主题的修改。配色预览使用 100% 背景不透明度。
-
-In **Style**, pick a theme and adjust **Base**, **Text**, or **Accent**. The reset arrow restores the current theme’s colors. Each card remembers its own changes to each theme. The preview below uses 100% background opacity.
-
-![九套纯色月历主题 / Nine solid calendar themes](纯色主题.png)
-
-## 日历和提醒事项 · Calendar and Reminders
-
-在「内容」里为每张卡片勾选日历和提醒清单。列表来自 Mac 的 EventKit，可能与苹果日历侧栏不同。同步到 Mac 的账户、生日和订阅日历以系统实际返回的来源为准。彩色竖线表示日程，空心圆表示未完成的提醒。应用只读取数据，不会写入日历或勾选提醒。
-
-Select calendars and reminder lists for each card under **Events**. The app uses sources available through EventKit on your Mac, which may differ from the Calendar sidebar. Colored bars mark events and circles mark incomplete reminders. The app never edits events or completes reminders.
-
-所选时段内的日程与提醒按时间排列，逾期和无日期提醒排在后面，可单独隐藏。卡片只显示空间能容纳的条目。权限可在「系统设置 → 隐私与安全性」的「日历」和「提醒事项」中分别管理。
-
-Events and reminders in the selected date range appear in chronological order. Overdue and undated reminders follow and can be hidden separately. Each card shows as many rows as fit. Manage Calendar and Reminders access separately in **System Settings → Privacy & Security**.
 
 ## 添加自己的宠物 · Add your own pets
 
