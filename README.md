@@ -4,6 +4,36 @@
 
 macOS 14+　·　Apple silicon & Intel　·　v0.6.0 Beta　·　14 MB
 
+## 首次安装 · First install
+
+点上方链接下载 **Calendar-Nook.dmg**，无需下载 Source code。双击安装包，把日历小筑拖入「应用程序」。复制完成后推出磁盘映像，从「应用程序」打开。**如果能直接打开，跳过图中第 2、3 步。**
+
+Download **Calendar-Nook.dmg** above and skip the source archives. Open the DMG, drag Calendar Nook to Applications, then eject the disk image. Launch it from Applications. **If it opens normally, skip steps 2 and 3.**
+
+![安装示意图。拖入应用程序。若 Apple 无法验证，点完成。确认来源可信后，在系统设置的隐私与安全性中为日历小筑选择仍要打开。Install in Applications. If Apple cannot verify the app, click Done. Only if trusted, choose Open Anyway in System Settings → Privacy & Security.](Install-guide.png)
+
+> [!IMPORTANT]
+> **仅适用于「Apple 无法验证」的提示。** 此免费测试版采用本地临时签名，未经 Apple 公证。确认安装包来自本页、校验值一致且你信任该应用后，再点「完成」→「系统设置」→「隐私与安全性」，向下找到「日历小筑」，点「仍要打开」并确认。若系统提示应用已损坏或含恶意软件，请停止使用。[Apple 安全说明](https://support.apple.com/zh-cn/102445)
+>
+> **Only for the “Apple could not verify” warning.** This free beta is ad hoc signed and has not been notarized by Apple. Check the download source and SHA-256 above. If you trust the app, click **Done**, go to **System Settings → Privacy & Security**, scroll to **Calendar Nook** and choose **Open Anyway**. Stop if macOS reports damage or malware. [Apple’s guidance](https://support.apple.com/en-us/102445)
+
+<details>
+<summary>如何核对安装包？ · How to verify the download</summary>
+
+在「终端」输入 `shasum -a 256`，加一个空格，把下载的 DMG 拖进终端后按回车。将结果与上方 SHA-256 链接里的 64 位校验值逐字比对。不一致时请勿打开。
+
+In Terminal, type `shasum -a 256` followed by a space. Drag the downloaded DMG into Terminal and press Return. Compare the 64 characters with the SHA-256 file linked above. If they differ, do not open the DMG.
+
+</details>
+
+## 本地运行 · Works offline
+
+**无需注册，安装后可离线使用。日历小筑不会上传你的照片、日程或提醒事项。** 只想看日期，首次打开选「显示月历」即可，无需授权。要同时显示日程，点「连接并显示」并按需授权。iCloud、Google 等账户仍按你的系统设置同步，离线时只能看到已同步到 Mac 的内容。[隐私说明](PRIVACY.md)
+
+**No sign-up or internet connection required after installation. Calendar Nook never uploads your photos, events or reminders.** Choose **Show month** to start without granting access. For your schedule, choose **Connect and show** and grant the permissions you need. Services such as iCloud and Google follow your existing sync settings. Offline, you see the data already on your Mac. [Privacy details](PRIVACY.md)
+
+## 桌面预览 · Desktop preview
+
 把日程放在 Mac 桌面上。你可以挑选内容，自选照片做背景，调节透明度和大小，再让喜欢的小猫小狗趴在卡片边缘。
 
 Keep your schedule on your Mac desktop. Choose which calendars to display, use a personal photo as the background, adjust its opacity or size, and place cats or dogs along any edge of the card.
@@ -11,24 +41,6 @@ Keep your schedule on your Mac desktop. Choose which calendars to display, use a
 ![日历小筑中文界面](中文版预览.png)
 
 [English interface preview](English%20Preview.png) · [仅月历预览 / Month only](仅月历预览.png)
-
-## 下载安装 · Install
-
-**免费测试版 0.6.0 · macOS 14 或更高版本 · Apple 芯片和 Intel 共用一个安装包**
-
-1. 打开本页面的 **Releases**，在版本附件 **Assets** 里下载 **Calendar-Nook.dmg**。请跳过 GitHub 自动生成的 Source code 压缩包。无需编程或安装 Xcode。
-2. 双击 DMG，把左边的日历小筑拖到右边的「应用程序」。复制完成后推出磁盘映像。
-3. 在「应用程序」中打开日历小筑。选择「显示月历」即可在桌面使用。要同时显示日程，点「连接并显示」并按需授权。
-
-**首次打开提醒**　本测试版只做了本地临时签名，未通过 Apple Developer ID 签名和公证。macOS 可能阻止首次打开。确认下载来源、文件完整性和提示内容后，按 [Apple 关于安全打开应用的说明](https://support.apple.com/zh-cn/102445) 操作。若提示应用已损坏或含恶意软件，请停止使用。无需关闭系统安全功能。
-
-**Free beta 0.6.0 · macOS 14 or later · One installer for Apple silicon and Intel**
-
-1. Open **Releases**, then download **Calendar-Nook.dmg** under **Assets**. Skip the automatically generated source archives. No Xcode or terminal required.
-2. Open the DMG, drag Calendar Nook onto Applications, then eject the disk image.
-3. Launch Calendar Nook from Applications. Select **Show month** for a calendar without permissions, **Connect and show** for your schedule.
-
-**First launch**　This beta has a local ad hoc signature. It has no Apple Developer ID signature or notarization. macOS may block it. Check the source, file integrity and warning, then follow [Apple’s guidance](https://support.apple.com/en-us/102445). Stop if macOS reports damage or malware. Keep system security features enabled.
 
 ![首次使用 / First launch](首次使用.png)
 
