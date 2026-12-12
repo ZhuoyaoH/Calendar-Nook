@@ -4,9 +4,9 @@
 
 macOS 14+　·　Apple silicon & Intel　·　v0.6.0 Beta　·　14 MB
 
-把日程放在 Mac 桌面上。你可以挑选要显示的日历，用自己的照片做背景，调节透明度，再让喜欢的猫狗趴在卡片边缘。
+把日程放在 Mac 桌面上。你可以挑选内容，自选照片做背景，调节透明度和大小，再让喜欢的小猫小狗趴在卡片边缘。
 
-Keep your schedule on your Mac desktop. Choose which calendars to display, use a personal photo as the background, adjust its opacity, and place cats or dogs along any edge of the card.
+Keep your schedule on your Mac desktop. Choose which calendars to display, use a personal photo as the background, adjust its opacity or size, and place cats or dogs along any edge of the card.
 
 ![日历小筑中文界面](中文版预览.png)
 
